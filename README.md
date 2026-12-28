@@ -1,12 +1,20 @@
 # EzuraArc Agent Lab
 
-Daily Agentic AI internship tasks at EzuraArc.
+## Day 1 - First LLM Call
 
-## Project Structure
-
-- `day01/` - Python project with LLM integration and conversation memory.
-- `data/` - Sample data for internship tasks.
+A simple Gemini-powered terminal chatbot using Python.
 
 ## Setup
 
-Setup instructions will be added as the project develops.
+1. Create and activate a virtual environment.
+2. Install dependencies:
+
+   pip install -r requirements.txt
+
+3. Add your Gemini API key to `.env`:
+
+   GEMINI_API_KEY=your_api_key
+
+## Run
+
+python day1/hello_llm.py
