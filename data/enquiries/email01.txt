@@ -1,0 +1,9 @@
+SAMPLE
+
+Subject: Website for my bakery
+
+Hello,
+I own Sweet Crumbs Bakery in Chennai. I want a modern website to display our cakes, menus and prices. My budget is Rs. 20,000. I would like to complete this within two weeks.
+
+Name: Arun Kumar
+Contact: arun@example.com

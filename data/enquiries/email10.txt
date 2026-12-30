@@ -1,0 +1,9 @@
+SAMPLE
+
+Subject: Help with an app
+
+Hello,
+We are a startup based in Hyderabad. We have an idea for an app that connects local service providers with customers. We need help understanding the development process and possible cost.
+
+Name: Ananya
+Contact: ananya@example.com

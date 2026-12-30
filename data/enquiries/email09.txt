@@ -1,0 +1,9 @@
+SAMPLE
+
+Subject: Appointment booking system
+
+Hello,
+Our dental clinic in Tiruppur wants an appointment booking system. Patients should be able to select available slots and receive booking confirmations. We have a budget of Rs. 50,000.
+
+Name: Dr. Kumar
+Contact: kumar@example.com

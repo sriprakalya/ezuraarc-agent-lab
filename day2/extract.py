@@ -127,7 +127,7 @@ def extract_lead(email_text: str, prompt_version="v1") -> Lead:
     prompt = selected_prompt + "\n\nCustomer email:\n" + email_text
 
     interaction = client.interactions.create(
-        model="gemini-helium",
+        model="gemini-3.5-flash-lite",
         input=prompt,
         response_format={
             "type": "text",
@@ -143,36 +143,40 @@ def extract_lead(email_text: str, prompt_version="v1") -> Lead:
         return Lead.model_validate_json(raw_json)
 
     except ValidationError as error:
-        print("Validation failed. Asking Gemini to fix the output...")
+    print("Validation failed. Asking Gemini to fix the output...")
 
-        retry_prompt = f"""
-        Your previous JSON output failed Pydantic validation.
+    retry_prompt = f"""
+    Your previous JSON output failed Pydantic validation.
 
-        Original instructions:
-        {selected_prompt}
+    Original instructions:
+    {selected_prompt}
 
-        Validation errors:
-        {error}
+    Original customer email:
+    {email_text}
 
-        Previous output:
-        {raw_json}
+    Validation errors:
+    {error}
 
-        Correct the JSON and return only corrected JSON.
-        """
+    Previous output:
+    {raw_json}
 
-        retry = client.interactions.create(
-            model="gemini-helium",
-            input=retry_prompt,
-            response_format={
-                "type": "text",
-                "mime_type": "application/json",
-                "schema": Lead.model_json_schema(),
-            },
-            store=False,
-        )
+    Correct the JSON using the original email.
+    Do not invent missing information.
+    Return only corrected JSON.
+    """
 
-        return Lead.model_validate_json(retry.output_text)
+    retry = client.interactions.create(
+        model="gemini-3.5-flash-lite",
+        input=retry_prompt,
+        response_format={
+            "type": "text",
+            "mime_type": "application/json",
+            "schema": Lead.model_json_schema(),
+        },
+        store=False,
+    )
 
+    return Lead.model_validate_json(retry.output_text)
 
 
 # 5. Run extraction on all sample emails

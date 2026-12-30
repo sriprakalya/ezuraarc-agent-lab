@@ -1,0 +1,9 @@
+SAMPLE
+
+Subject: Business website enquiry
+
+Hello,
+I own a small restaurant in Salem. I need a website with our menu, location and contact details. Please share your pricing and process.
+
+Name: Meena
+Contact: meena@example.com

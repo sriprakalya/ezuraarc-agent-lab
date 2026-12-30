@@ -1,0 +1,9 @@
+SAMPLE
+
+Subject: School management software
+
+Hello,
+I manage a school in Tiruchengode. We need software to manage student records, attendance and fees. Our estimated budget is Rs. 1,50,000. We would like to start next month.
+
+Name: Senthil
+Contact: senthil@example.com
