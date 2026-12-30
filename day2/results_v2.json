@@ -1,1 +1,122 @@
-[]
+[
+    {
+        "email_file": "email01.txt",
+        "lead": {
+            "name": "Arun Kumar",
+            "business_type": "Bakery",
+            "city": "Chennai",
+            "what_they_need": "Modern website to display cakes, menus and prices",
+            "budget_inr": 20000,
+            "urgency": "high",
+            "contact": "arun@example.com"
+        }
+    },
+    {
+        "email_file": "email02.txt",
+        "lead": {
+            "name": "Priya",
+            "business_type": "Clinic",
+            "city": "Coimbatore",
+            "what_they_need": "Mobile application for booking appointments and viewing appointment history",
+            "budget_inr": 80000,
+            "urgency": "high",
+            "contact": "9876543210"
+        }
+    },
+    {
+        "email_file": "email03.txt",
+        "lead": {
+            "name": "Ravi",
+            "business_type": null,
+            "city": null,
+            "what_they_need": "Software for business",
+            "budget_inr": null,
+            "urgency": "medium",
+            "contact": null
+        }
+    },
+    {
+        "email_file": "email04.txt",
+        "lead": {
+            "name": "Karthik",
+            "business_type": "Clothing shop",
+            "city": "Madurai",
+            "what_they_need": "Online website where customers can view products and place orders",
+            "budget_inr": 30000,
+            "urgency": "medium",
+            "contact": "karthik@example.com"
+        }
+    },
+    {
+        "email_file": "email05.txt",
+        "lead": {
+            "name": "Meena",
+            "business_type": "Restaurant",
+            "city": "Salem",
+            "what_they_need": "Website with menu, location and contact details",
+            "budget_inr": null,
+            "urgency": "medium",
+            "contact": "meena@example.com"
+        }
+    },
+    {
+        "email_file": "email06.txt",
+        "lead": {
+            "name": "Divya",
+            "business_type": "Handmade products",
+            "city": "Erode",
+            "what_they_need": "E-commerce website with payment integration, product listings and order tracking",
+            "budget_inr": null,
+            "urgency": "medium",
+            "contact": "9876501234"
+        }
+    },
+    {
+        "email_file": "email07.txt",
+        "lead": {
+            "name": "Senthil",
+            "business_type": "School",
+            "city": "Tiruchengode",
+            "what_they_need": "School management software to manage student records, attendance and fees",
+            "budget_inr": 150000,
+            "urgency": "medium",
+            "contact": "senthil@example.com"
+        }
+    },
+    {
+        "email_file": "email08.txt",
+        "lead": {
+            "name": "Nisha",
+            "business_type": "Digital marketing agency",
+            "city": "Bengaluru",
+            "what_they_need": "Professional website",
+            "budget_inr": null,
+            "urgency": "high",
+            "contact": "nisha@example.com"
+        }
+    },
+    {
+        "email_file": "email09.txt",
+        "lead": {
+            "name": "Dr. Kumar",
+            "business_type": "Dental clinic",
+            "city": "Tiruppur",
+            "what_they_need": "Appointment booking system",
+            "budget_inr": 50000,
+            "urgency": "medium",
+            "contact": "kumar@example.com"
+        }
+    },
+    {
+        "email_file": "email10.txt",
+        "lead": {
+            "name": "Ananya",
+            "business_type": "Startup",
+            "city": "Hyderabad",
+            "what_they_need": "Help understanding the development process and possible cost for an app",
+            "budget_inr": null,
+            "urgency": "medium",
+            "contact": "ananya@example.com"
+        }
+    }
+]
