@@ -143,7 +143,7 @@ def extract_lead(email_text: str, prompt_version="v1") -> Lead:
         return Lead.model_validate_json(raw_json)
 
     except ValidationError as error:
-    print("Validation failed. Asking Gemini to fix the output...")
+        print("Validation failed. Asking Gemini to fix the output...")
 
     retry_prompt = f"""
     Your previous JSON output failed Pydantic validation.
