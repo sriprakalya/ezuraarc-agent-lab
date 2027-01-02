@@ -1,0 +1,54 @@
+
+{
+  "notice": "SAMPLE DATA - These are fictional EzuraArc services created for the Day 3 Agentic AI Internship exercise.",
+  "services": [
+    {
+      "id": 1,
+      "name": "Business Website Development",
+      "description": "Development of professional and responsive websites for small businesses.",
+      "sample": true
+    },
+    {
+      "id": 2,
+      "name": "E-commerce Website Development",
+      "description": "Online shopping websites with product listings, shopping carts and payment integration.",
+      "sample": true
+    },
+    {
+      "id": 3,
+      "name": "Landing Page Development",
+      "description": "Single-page websites designed to promote products, services or marketing campaigns.",
+      "sample": true
+    },
+    {
+      "id": 4,
+      "name": "Mobile App Development",
+      "description": "Development of mobile applications for Android and iOS platforms.",
+      "sample": true
+    },
+    {
+      "id": 5,
+      "name": "UI/UX Design",
+      "description": "User interface and user experience design for websites and mobile applications.",
+      "sample": true
+    },
+    {
+      "id": 6,
+      "name": "SEO Optimization",
+      "description": "Website optimization to improve search engine visibility and organic traffic.",
+      "sample": true
+    },
+    {
+      "id": 7,
+      "name": "AI Chatbot Development",
+      "description": "AI-powered chatbots for customer support and automated business enquiries.",
+      "sample": true
+    },
+    {
+      "id": 8,
+      "name": "Website Maintenance",
+      "description": "Regular website updates, bug fixes, security checks and technical support.",
+      "sample": true
+    }
+  ]
+}
